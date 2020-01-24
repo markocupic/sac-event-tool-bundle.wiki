@@ -1,0 +1,1 @@
+![](https://www.sac-pilatus.ch/files/theme-sac-pilatus/images/logos/logo-header.svg)
