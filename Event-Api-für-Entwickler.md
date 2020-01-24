@@ -32,7 +32,7 @@ https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&dateStart=2018-
 
 Wird kein Jahr und kein Startdatum angeben, werden die in der Zukunft stattfindenden Events gelistet.
 
-**courseId** oder **eventId**  Suche nach Kursnummer oder Tourennummer
+**courseId** oder **eventId**  Suche nach Kursnummer oder Tourennummer Gesetzte Datumsfilter werden nicht berücksichtigt.
 https://www.myhost.ch/ajaxEventApi/getEventList?eventId=2020-6159
 
 **username**  Leiter-Username tl_user
