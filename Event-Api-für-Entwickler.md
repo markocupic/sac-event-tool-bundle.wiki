@@ -27,7 +27,7 @@ Zeige den Titel aller zukünftigen Touren mit dem Suchbegriff "Pilatus"
 https://www.sac-pilatus.ch/ajaxEventApi/getEventList?eventType[]=tour&searchterm=Pilatus+Klettern&fields[]=title
 
 **dateStart** Startdatum im Format YYYY-mm-dd
-Zeige den Titel aller Touren ab 2019-12-19
+Zeige den Titel aller Touren ab 2018-12-19
 https://www.sac-pilatus.ch/ajaxEventApi/getEventList?eventType[]=tour&startDate=2019-12-19&fields[]=title
 
 organizers, tourType, courseType, courseId, year, dateStart, searchterm, eventId, courseId, arrIds
