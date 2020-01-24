@@ -1,6 +1,6 @@
 # Die Event API
 Um an die Daten der Events zu gelangen, lässt sich die Event API nutzen. Per Url lässt sich bequem eine Abfrage einrichten. 
-Als Antwort bekommt man vom Server die Event Daten im JSON Format.
+Als Antwort bekommt man vom Server die Event Daten im JSON Format. Die Daten lassen sich dann in vue.js Applikationen verwerten.
 
 Alle Parameter sind optional und können benutzt werden um die Events zu filtern:
 
@@ -30,6 +30,10 @@ https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&searchterm=Pila
 Zeige den Titel aller Touren vom 2018-12-19 bis 2019-02-19
 https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&dateStart=2018-12-19&&dateEnd=2019-02-19&fields[]=title
 
+Wird kein Jahr und kein Startdatum angeben, werden die in der Zukunft stattfindenden Events gelistet.
+
 **courseId** oder **eventId**  Suche nach Kursnummer oder Tourennummer
 https://www.myhost.ch/ajaxEventApi/getEventList?eventId=2020-6159
 
+**eventType** oder **courseType**  Suche nach Tourtyp (z.B. Hochtour) oder Kurstyp (z.B. Knotenkurs)
+https://www.myhost.ch/ajaxEventApi/getEventList?tourType=2
