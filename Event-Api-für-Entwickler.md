@@ -35,5 +35,10 @@ Wird kein Jahr und kein Startdatum angeben, werden die in der Zukunft stattfinde
 **courseId** oder **eventId**  Suche nach Kursnummer oder Tourennummer
 https://www.myhost.ch/ajaxEventApi/getEventList?eventId=2020-6159
 
+**username**  Leiter-Username tl_user
+https://www.myhost.ch/ajaxEventApi/getEventList?username=markocupic
+
+### Parameter mit dem Datentyp "int"
+
 **eventType** oder **courseType**  Suche nach Tourtyp (z.B. Hochtour) oder Kurstyp (z.B. Knotenkurs)
 https://www.myhost.ch/ajaxEventApi/getEventList?tourType=2
