@@ -42,3 +42,7 @@ https://www.myhost.ch/ajaxEventApi/getEventList?username=markocupic
 
 **eventType** oder **courseType**  Suche nach Tourtyp (z.B. Hochtour) oder Kurstyp (z.B. Knotenkurs)
 https://www.myhost.ch/ajaxEventApi/getEventList?tourType=2
+
+**limit** und **offset**
+Zeige 10 Touren beginnend bei 100:
+https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&offset=100&limit=10&fields[]=title
