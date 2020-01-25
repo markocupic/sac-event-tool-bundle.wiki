@@ -28,7 +28,7 @@ https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&searchterm=Pila
 
 **dateStart** **dateEnd** Startdatum/Enddatum im Format YYYY-mm-dd
 Zeige den Titel aller Touren vom 2018-12-19 bis 2019-02-19
-https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&dateStart=2018-12-19&&dateEnd=2019-02-19&fields[]=title
+https://www.myhost.ch/ajaxEventApi/getEventList?eventType[]=tour&dateStart=2018-12-19&dateEnd=2019-02-19&fields[]=title
 
 Wird kein Jahr und kein Startdatum angeben, werden die in der Zukunft stattfindenden Events gelistet.
 
